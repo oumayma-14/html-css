@@ -1,0 +1,120 @@
+header{
+	position: fixed;
+	top: 0;
+	height:20%;
+	left: 0;
+	width: 100%;
+	background-color: rgb(247, 247, 177);}
+footer{
+	position: fixed;
+	bottom: 0;
+	height:10%;
+	left: 0;
+	width: 80%;
+	background-color: rgb(245, 245, 174);}
+nav{
+	position: fixed;
+	top: 20%;
+	height:15%;
+	left: 0;
+	width: 80%;
+	background-color:brown;}
+main{
+	position: absolute;
+	top: 35%;
+	height:65%;
+	left: 0%;
+	width: 80%;
+	background-color: burlywood;}
+aside{position:absolute;
+	top: 20%;
+	height:80%;
+	right:0;
+	width: 20%;
+	background-color: brown;}
+    iframe{width:100%;
+        height: 100%}
+        ul{
+            list-style: none;
+           
+        }
+        a{
+            text-decoration: none;
+        }
+        #i1{
+            width: 50%;
+            margin-top: 50%;
+            margin-left: 25%;
+            border-top-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+            transition:box-shadow 2s,transform 3s ;
+            }
+            #i1:hover{
+                box-shadow:5px 5px 3px #661378;
+                transform: rotate(45deg);
+            }
+            .l1{
+                border: solid 3px rgb(241, 197, 139);
+                border-radius: 10px;
+                padding: 10px;
+                margin-bottom: 20px;
+                text-align: center;
+                background-color: rgb(247, 247, 152);
+                margin-right:20%;
+                display:inline-block;
+                font-style: italic;
+                font-weight: bold;
+                transition: background-color 3s ,border-color 3s,transform 3s;
+                }
+            .l1:hover{
+                background-color:brown;
+                border-color:beige;
+                transform: scale(1.5);
+            }
+           #p1{
+               text-transform: capitalize;
+               font-size: 18px;
+               text-shadow:3px 3px 2px  rgb(32, 127, 175);
+               font-family: sans-serif;
+           }
+           .im{
+               width:200px ;
+              border: 5px brown dotted;
+              border-top-right-radius:20px ;
+              border-bottom-left-radius: 20px;
+              box-shadow:5px 5px  brown;
+              opacity: 3px ;
+              margin-left: 30%;
+           }
+           #p2{
+               width: 80%;
+               margin-left: 10%;
+               top: 20px;
+               text-align: center;
+               font-size: 18px;
+               font-style: italic;
+               font-weight: bold;
+               border: solid brown 2px ;
+               border-radius: 25px;
+           }
+           ol{
+               list-style-type: upper-roman;
+               border: 4px brown;
+               border-style: groove;
+               border-radius: 10px;
+               width: 80%;
+               margin-left: 10%;
+           }
+.c2{
+    font-size: 16px;
+
+}
+#form{
+    text-align: center;
+}
+.in{
+    border: 3px solid black ;
+    border-radius: 5px;
+    background-color: yellow;
+}
+         
